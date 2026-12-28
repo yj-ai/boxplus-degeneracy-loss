@@ -1,0 +1,15 @@
+released: Gx.Hz^T nonzero 0, Gx.Hx^T nonzero 1388, Gz.Hx^T nonzero 0, Gz.Hz^T nonzero 1388
+ranks: Hx 99, Hz 99, Gx 101, [Hx;Gx] 101, Gz 101, [Hz;Gz] 101
+Hx_full: 100 rows of weight 4, every edge in exactly 2 checks, rank 99
+Hz_full: 100 rows of weight 4, every edge in exactly 2 checks, rank 99
+X-type (for Gx): representative 1 from check 0 edge 0, weight 10
+X-type (for Gx): representative 2 from check 0 edge 100, weight 10
+Z-type (for Gz): representative 1 from check 0 edge 0, weight 10
+Z-type (for Gz): representative 2 from check 0 edge 100, weight 10
+logical pairing Lx.Lz^T mod 2 =
+[[1 0]
+ [0 1]]  (rank 2: the two classes of each type are paired)
+Gx_HL: 102 rows, rank 101; same row space as the released 101 rows (rank of the union 101); commutes with the other-type checks; weights {4: 100, 10: 2}, ones 420; rows shared with the released set 20
+  released Gx: weights min 4 median 10 max 26, ones 1102, pure stabilizer rows 81 (rank 81), rows with a logical component 20
+Gz_HL: 102 rows, rank 101; same row space as the released 101 rows (rank of the union 101); commutes with the other-type checks; weights {4: 100, 10: 2}, ones 420; rows shared with the released set 20
+  released Gz: weights min 4 median 10 max 26, ones 1102, pure stabilizer rows 81 (rank 81), rows with a logical component 20
